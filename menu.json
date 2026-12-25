@@ -224,28 +224,28 @@
         "price": 499
       }
     ],
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/french-fries.jpg"
   },
   {
     "id": 19,
     "name": "Nuggets & Fries",
     "category": "Starter",
     "price": 650,
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/nuggets-fries.jpg"
   },
   {
     "id": 33,
     "name": "Chicken Strips (4 Pcs)",
     "category": "Starter",
     "price": 899,
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/chicken-strips.jpg"
   },
   {
     "id": 34,
     "name": "Fish Strips (6 Pcs)",
     "category": "Starter",
     "price": 1399,
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/fish-strips.jpg"
   },
   {
     "id": 35,
@@ -318,14 +318,14 @@
     "category": "Wrap",
     "description": "Crispy chicken with sauces in wrap",
     "price": 850,
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/wrap.jpg"
   },
   {
     "id": 41,
     "name": "Grilled Jumbo Wrap",
     "category": "Wrap",
     "price": 899,
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/wrap.jpg"
   },
   {
     "id": 42,
