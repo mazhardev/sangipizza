@@ -313,14 +313,6 @@
     "image": "https://sangipizza.com/menu-images/burgers.jpg"
   },
   {
-    "id": 11,
-    "name": "Smashed Beef Burger",
-    "category": "Burger",
-    "description": "Juicy smashed beef patty with special sauce",
-    "price": 590,
-    "image": "https://sangipizza.com/menu-images/burgers.jpg"
-  },
-  {
     "id": 10,
     "name": "Crispy Zee Wrap",
     "category": "Wrap",
@@ -333,14 +325,6 @@
     "name": "Grilled Jumbo Wrap",
     "category": "Wrap",
     "price": 899,
-    "image": "https://sangipizza.com/soon.png"
-  },
-  {
-    "id": 9,
-    "name": "Signature Grilled Wrap",
-    "category": "Wrap",
-    "description": "Grilled chicken with fresh veggies in a soft wrap",
-    "price": 790,
     "image": "https://sangipizza.com/soon.png"
   },
   {
@@ -421,14 +405,6 @@
     "name": "Moroccan Steak",
     "category": "Steak",
     "price": 2199,
-    "image": "https://sangipizza.com/menu-images/steak.jpg"
-  },
-  {
-    "id": 8,
-    "name": "Grilled Chicken Steak",
-    "category": "Steak",
-    "description": "Tender grilled chicken steak with side salad",
-    "price": 950,
     "image": "https://sangipizza.com/menu-images/steak.jpg"
   },
   {
