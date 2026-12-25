@@ -3,25 +3,20 @@
     "id": 1,
     "dealNo": 1,
     "title": "Deal No.1",
-    "isFreshDeal": true,
-    "description": "1 Small Fajita Pizza, 1 Zinger Burger, 2 Drinks (300ml)",
-    "price": 1100,
-    "image": "https://sangipizza.com/soon.png",
+    "description": "1 Mexican Fajita Pizza (S), 1 Zinger Burger, 2 Drink (300ml)",
+    "price": 1199,
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg",
     "items": [
       {
-        "menuItemId": 101,
         "name": "Mexican Fajita Pizza",
         "size": "S",
         "quantity": 1
       },
       {
-        "menuItemId": 102,
         "name": "Zinger Burger",
-        "size": "Regular",
         "quantity": 1
       },
       {
-        "menuItemId": 103,
         "name": "Drink",
         "size": "300ml",
         "quantity": 2
@@ -32,31 +27,20 @@
     "id": 2,
     "dealNo": 2,
     "title": "Deal No.2",
-    "isFreshDeal": true,
-    "description": "1 Grilled Chicken Steak, 1 Grilled Wrap, 1 Large Fries, 1 Ltr Drink",
-    "price": 1830,
-    "image": "https://sangipizza.com/soon.png",
+    "description": "1 Extreme Supreme Pizza (M), 1 Black Pepper Chicken Steak, 1 Drink (1 Ltr)",
+    "price": 2999,
+    "image": "https://sangipizza.com/menu-images/steak.jpg",
     "items": [
       {
-        "menuItemId": 104,
-        "name": "Grilled Chicken Steak",
-        "size": "Regular",
+        "name": "Extreme Supreme Pizza",
+        "size": "M",
         "quantity": 1
       },
       {
-        "menuItemId": 105,
-        "name": "Signature Grilled Wrap",
-        "size": "Regular",
+        "name": "Black Pepper Chicken Steak",
         "quantity": 1
       },
       {
-        "menuItemId": 106,
-        "name": "French Fries",
-        "size": "Large",
-        "quantity": 1
-      },
-      {
-        "menuItemId": 107,
         "name": "Drink",
         "size": "1 Ltr",
         "quantity": 1
@@ -67,27 +51,28 @@
     "id": 3,
     "dealNo": 3,
     "title": "Deal No.3",
-    "isFreshDeal": true,
-    "description": "1 Medium Extreme Supreme Pizza, 1 Black Pepper Chicken Steak, 1 Ltr Drink",
-    "price": 1990,
-    "image": "https://sangipizza.com/soon.png",
+    "description": "1 Regular Flavour Pizza (M), 1 Special Flavour Pizza (M), 1 Hot Wings (6 Pcs), 1 Drink (1.5 Ltr)",
+    "price": 2899,
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg",
     "items": [
       {
-        "menuItemId": 108,
-        "name": "Extreme Supreme Pizza",
+        "name": "Regular Flavour Pizza",
         "size": "M",
         "quantity": 1
       },
       {
-        "menuItemId": 109,
-        "name": "Black Pepper Chicken Steak",
-        "size": "Regular",
+        "name": "Special Flavour Pizza",
+        "size": "M",
         "quantity": 1
       },
       {
-        "menuItemId": 107,
+        "name": "Hot Wings",
+        "size": "6 Pcs",
+        "quantity": 1
+      },
+      {
         "name": "Drink",
-        "size": "1 Ltr",
+        "size": "1.5 Ltr",
         "quantity": 1
       }
     ]
@@ -96,30 +81,24 @@
     "id": 4,
     "dealNo": 4,
     "title": "Deal No.4",
-    "description": "2 Medium Pizza (1 Reg + 1 Sp), 6 Hot Wings, 1.5 Ltr Drink",
-    "price": 2490,
-    "image": "https://sangipizza.com/soon.png",
+    "description": "1 Signature Flavour Pizza (L), 1 Spin Rolls, 1 Polo Prima Vera Pasta, 1 Drink (1.5 Ltr)",
+    "price": 4099,
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg",
     "items": [
       {
-        "menuItemId": 101,
-        "name": "Mexican Fajita Pizza",
-        "size": "M",
+        "name": "Signature Flavour Pizza",
+        "size": "L",
         "quantity": 1
       },
       {
-        "menuItemId": 108,
-        "name": "Extreme Supreme Pizza",
-        "size": "M",
+        "name": "Spin Rolls",
         "quantity": 1
       },
       {
-        "menuItemId": 110,
-        "name": "Hot Wings",
-        "size": "6 pcs",
+        "name": "Polo Prima Vera Pasta",
         "quantity": 1
       },
       {
-        "menuItemId": 111,
         "name": "Drink",
         "size": "1.5 Ltr",
         "quantity": 1
@@ -130,30 +109,31 @@
     "id": 5,
     "dealNo": 5,
     "title": "Deal No.5",
-    "description": "2 Grilled Wraps, 2 Zinger Burgers, 1 Large Fries, 1.5 Ltr Drink",
-    "price": 2790,
-    "image": "https://sangipizza.com/soon.png",
+    "description": "2 Special Flavour Pizza (L), 1 Hot Wings (6 Pcs), 1 Nuggets (6 Pcs), 1 French Fries (Regular), 1 Drink (1.5 Ltr)",
+    "price": 5099,
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg",
     "items": [
       {
-        "menuItemId": 105,
-        "name": "Signature Grilled Wrap",
-        "size": "Regular",
+        "name": "Special Flavour Pizza",
+        "size": "L",
         "quantity": 2
       },
       {
-        "menuItemId": 102,
-        "name": "Zinger Burger",
-        "size": "Regular",
-        "quantity": 2
-      },
-      {
-        "menuItemId": 106,
-        "name": "French Fries",
-        "size": "Large",
+        "name": "Hot Wings",
+        "size": "6 Pcs",
         "quantity": 1
       },
       {
-        "menuItemId": 111,
+        "name": "Nuggets",
+        "size": "6 Pcs",
+        "quantity": 1
+      },
+      {
+        "name": "French Fries",
+        "size": "Regular",
+        "quantity": 1
+      },
+      {
         "name": "Drink",
         "size": "1.5 Ltr",
         "quantity": 1
@@ -163,46 +143,78 @@
   {
     "id": 6,
     "dealNo": 6,
-    "title": "Deal No.6",
-    "description": "2 Large Pizzas, 6 Hot Wings, 6 Nuggets, 1 Reg Fries, 1.5 Ltr Drink",
-    "price": 3790,
-    "image": "https://sangipizza.com/soon.png",
+    "title": "Sangi Platter",
+    "description": "1 Baked Wings (6 Pcs), 1 Spin Rolls (4 Pcs), 1 French Fries (Regular), 1 Dip Sauce",
+    "price": 1250,
+    "image": "https://sangipizza.com/menu-images/wings.jpg",
     "items": [
       {
-        "menuItemId": 112,
-        "name": "Chicken Tikka Pizza",
-        "size": "L",
+        "name": "Baked Wings",
+        "size": "6 Pcs",
         "quantity": 1
       },
       {
-        "menuItemId": 113,
-        "name": "Extreme Supreme Pizza",
-        "size": "L",
+        "name": "Spin Rolls",
+        "size": "4 Pcs",
         "quantity": 1
       },
       {
-        "menuItemId": 110,
-        "name": "Hot Wings",
-        "size": "6 pcs",
-        "quantity": 1
-      },
-      {
-        "menuItemId": 114,
-        "name": "Nuggets",
-        "size": "6 pcs",
-        "quantity": 1
-      },
-      {
-        "menuItemId": 106,
         "name": "French Fries",
         "size": "Regular",
         "quantity": 1
       },
       {
-        "menuItemId": 111,
+        "name": "Dip Sauce",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "dealNo": 7,
+    "title": "Mega Birthday Bash",
+    "description": "1 Royal Crown Crust Pizza (L), 1 Sangi Signature Pizza (L), 1 Malai Boti Pizza (L), 2 Zinger Burger, 1 Hot Wings (6 Pcs), 1 Nuggets (6 Pcs), 2 French Fries (Regular), 3 Drink (1.5 Ltr)",
+    "price": 9999,
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg",
+    "items": [
+      {
+        "name": "Royal Crown Crust Pizza",
+        "size": "L",
+        "quantity": 1
+      },
+      {
+        "name": "Sangi Signature Pizza",
+        "size": "L",
+        "quantity": 1
+      },
+      {
+        "name": "Malai Boti Pizza",
+        "size": "L",
+        "quantity": 1
+      },
+      {
+        "name": "Zinger Burger",
+        "quantity": 2
+      },
+      {
+        "name": "Hot Wings",
+        "size": "6 Pcs",
+        "quantity": 1
+      },
+      {
+        "name": "Nuggets",
+        "size": "6 Pcs",
+        "quantity": 1
+      },
+      {
+        "name": "French Fries",
+        "size": "Regular",
+        "quantity": 2
+      },
+      {
         "name": "Drink",
         "size": "1.5 Ltr",
-        "quantity": 1
+        "quantity": 3
       }
     ]
   }

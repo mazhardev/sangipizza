@@ -6,13 +6,20 @@
     "isPopular": true,
     "description": "Spicy fajita chicken with bell peppers and onions",
     "sizes": [
-      { "label": "S", "price": 550 },
-      { "label": "M", "price": 1050 },
-      { "label": "L", "price": 1490 },
-      { "label": "XL", "price": 2090 },
-      { "label": "XXL", "price": 2590 }
+      {
+        "label": "S",
+        "price": 590
+      },
+      {
+        "label": "M",
+        "price": 1290
+      },
+      {
+        "label": "L",
+        "price": 1799
+      }
     ],
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
   },
   {
     "id": 2,
@@ -20,13 +27,81 @@
     "category": "Pizza",
     "description": "Tender chicken tikka pieces with special sauce",
     "sizes": [
-      { "label": "S", "price": 550 },
-      { "label": "M", "price": 1050 },
-      { "label": "L", "price": 1490 },
-      { "label": "XL", "price": 2090 },
-      { "label": "XXL", "price": 2590 }
+      {
+        "label": "S",
+        "price": 590
+      },
+      {
+        "label": "M",
+        "price": 1290
+      },
+      {
+        "label": "L",
+        "price": 1799
+      }
     ],
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Creamy Tikka Pizza",
+    "category": "Pizza",
+    "sizes": [
+      {
+        "label": "S",
+        "price": 590
+      },
+      {
+        "label": "M",
+        "price": 1290
+      },
+      {
+        "label": "L",
+        "price": 1799
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Cheese Pepperoni Pizza",
+    "category": "Pizza",
+    "sizes": [
+      {
+        "label": "S",
+        "price": 590
+      },
+      {
+        "label": "M",
+        "price": 1290
+      },
+      {
+        "label": "L",
+        "price": 1799
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Malai Boti Pizza",
+    "category": "Pizza",
+    "description": "Creamy malai boti chicken with cheese",
+    "sizes": [
+      {
+        "label": "S",
+        "price": 680
+      },
+      {
+        "label": "M",
+        "price": 1450
+      },
+      {
+        "label": "L",
+        "price": 2099
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
   },
   {
     "id": 3,
@@ -35,27 +110,74 @@
     "isPopular": true,
     "description": "Loaded with all our premium toppings",
     "sizes": [
-      { "label": "S", "price": 590 },
-      { "label": "M", "price": 1150 },
-      { "label": "L", "price": 1670 },
-      { "label": "XL", "price": 2190 },
-      { "label": "XXL", "price": 2790 }
+      {
+        "label": "S",
+        "price": 680
+      },
+      {
+        "label": "M",
+        "price": 1450
+      },
+      {
+        "label": "L",
+        "price": 2099
+      }
     ],
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
   },
   {
-    "id": 4,
-    "name": "Malai Boti Pizza",
+    "id": 30,
+    "name": "Yari Special Pizza",
     "category": "Pizza",
-    "description": "Creamy malai boti chicken with cheese",
     "sizes": [
-      { "label": "S", "price": 590 },
-      { "label": "M", "price": 1150 },
-      { "label": "L", "price": 1670 },
-      { "label": "XL", "price": 2190 },
-      { "label": "XXL", "price": 2790 }
+      {
+        "label": "S",
+        "price": 680
+      },
+      {
+        "label": "M",
+        "price": 1450
+      },
+      {
+        "label": "L",
+        "price": 2099
+      }
     ],
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Chicken Cheese Stuffer Pizza",
+    "category": "Pizza",
+    "description": "Cheesy stuffed crust with chicken topping",
+    "sizes": [
+      {
+        "label": "M",
+        "price": 1599
+      },
+      {
+        "label": "L",
+        "price": 2399
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Royal Crown Crust Pizza",
+    "category": "Pizza",
+    "description": "Delicious royal crown pizza with rich flavors",
+    "sizes": [
+      {
+        "label": "M",
+        "price": 1599
+      },
+      {
+        "label": "L",
+        "price": 2399
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
   },
   {
     "id": 5,
@@ -63,80 +185,116 @@
     "category": "Pizza",
     "description": "Signature special pizza loaded with toppings",
     "sizes": [
-      { "label": "S", "price": 1470 },
-      { "label": "M", "price": 2150 },
-      { "label": "L", "price": 2690 },
-      { "label": "XL", "price": 3090 }
+      {
+        "label": "M",
+        "price": 1599
+      },
+      {
+        "label": "L",
+        "price": 2399
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/pizzas.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Spin Rolls",
+    "category": "Starter",
+    "price": 699,
+    "image": "https://sangipizza.com/soon.png"
+  },
+  {
+    "id": 32,
+    "name": "Nacho Loaded Fries",
+    "category": "Starter",
+    "price": 999,
+    "image": "https://sangipizza.com/soon.png"
+  },
+  {
+    "id": 15,
+    "name": "French Fries",
+    "category": "Starter",
+    "variants": [
+      {
+        "option": "Plain",
+        "price": 499
+      },
+      {
+        "option": "Salsa",
+        "price": 499
+      }
     ],
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 6,
-    "name": "Royal Crown Pizza",
-    "category": "Pizza",
-    "description": "Delicious royal crown pizza with rich flavors",
-    "sizes": [
-      { "label": "S", "price": 1350 },
-      { "label": "M", "price": 1850 },
-      { "label": "L", "price": 2470 },
-      { "label": "XL", "price": 2990 }
-    ],
+    "id": 19,
+    "name": "Nuggets & Fries",
+    "category": "Starter",
+    "price": 650,
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 7,
-    "name": "Chicken Cheese Stuffer",
-    "category": "Pizza",
-    "description": "Cheesy stuffed crust with chicken topping",
-    "sizes": [
-      { "label": "S", "price": 1390 },
-      { "label": "M", "price": 2050 },
-      { "label": "L", "price": 2550 },
-      { "label": "XL", "price": 3050 }
-    ],
+    "id": 33,
+    "name": "Chicken Strips (4 Pcs)",
+    "category": "Starter",
+    "price": 899,
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 8,
-    "name": "Grilled Chicken Steak",
-    "category": "Steak",
-    "isPopular": true,
-    "description": "Tender grilled chicken steak with side salad",
-    "price": 950,
+    "id": 34,
+    "name": "Fish Strips (6 Pcs)",
+    "category": "Starter",
+    "price": 1399,
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 9,
-    "name": "Signature Grilled Wrap",
-    "category": "Wrap",
-    "isPopular": true,
-    "description": "Grilled chicken with fresh veggies in a soft wrap",
-    "price": 790,
+    "id": 35,
+    "name": "Dynamite Chicken (8 Pcs)",
+    "category": "Starter",
+    "price": 1199,
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 10,
-    "name": "Crispy Zee Wrap",
-    "category": "Wrap",
-    "description": "Crispy chicken with sauces in wrap",
-    "price": 690,
-    "image": "https://sangipizza.com/soon.png"
+    "id": 16,
+    "name": "Baked Wings (8 Pcs)",
+    "category": "Wings",
+    "price": 899,
+    "image": "https://sangipizza.com/menu-images/wings.jpg"
   },
   {
-    "id": 11,
-    "name": "Smashed Beef Burger",
+    "id": 18,
+    "name": "Hot Wings (8 Pcs)",
+    "category": "Wings",
+    "price": 799,
+    "image": "https://sangipizza.com/menu-images/wings.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Peri Peri Wings (8 Pcs)",
+    "category": "Wings",
+    "price": 699,
+    "image": "https://sangipizza.com/menu-images/wings.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Honey Mustard Wings",
+    "category": "Wings",
+    "price": 1199,
+    "image": "https://sangipizza.com/menu-images/wings.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Grill Burger",
     "category": "Burger",
-    "description": "Juicy smashed beef patty with special sauce",
-    "price": 590,
-    "image": "https://sangipizza.com/soon.png"
+    "price": 799,
+    "image": "https://sangipizza.com/menu-images/burgers.jpg"
   },
   {
-    "id": 12,
-    "name": "Cheese Stuffed Burger",
+    "id": 39,
+    "name": "Sangi's Special Burger",
     "category": "Burger",
-    "description": "Burger stuffed with melted cheese",
-    "price": 690,
-    "image": "https://sangipizza.com/soon.png"
+    "price": 1050,
+    "image": "https://sangipizza.com/menu-images/burgers.jpg"
   },
   {
     "id": 13,
@@ -144,111 +302,200 @@
     "category": "Burger",
     "isPopular": true,
     "description": "Crispy zinger fillet with fresh veggies",
-    "price": 540,
-    "image": "https://sangipizza.com/soon.png"
+    "price": 600,
+    "image": "https://sangipizza.com/menu-images/burgers.jpg"
   },
   {
-    "id": 14,
-    "name": "Hot Nashville Burger",
+    "id": 40,
+    "name": "Tandoori Burger",
     "category": "Burger",
-    "description": "Spicy Nashville-style chicken burger",
-    "price": 540,
+    "price": 699,
+    "image": "https://sangipizza.com/menu-images/burgers.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Crispy Zee Wrap",
+    "category": "Wrap",
+    "description": "Crispy chicken with sauces in wrap",
+    "price": 850,
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 15,
-    "name": "French Fries",
-    "category": "Starter",
-    "variants": [{ "option": "Plain / Salsa", "price": 300 }],
+    "id": 41,
+    "name": "Grilled Jumbo Wrap",
+    "category": "Wrap",
+    "price": 899,
     "image": "https://sangipizza.com/soon.png"
   },
   {
-    "id": 16,
-    "name": "Baked Wings",
-    "category": "Starter",
-    "variants": [{ "option": "6 Pcs", "price": 400 }],
-    "image": "https://sangipizza.com/soon.png"
-  },
-  {
-    "id": 17,
-    "name": "Chicken Cheese Fries",
-    "category": "Starter",
-    "price": 790,
-    "image": "https://sangipizza.com/soon.png"
-  },
-  {
-    "id": 18,
-    "name": "Hot Wings",
-    "category": "Starter",
-    "variants": [{ "option": "6 Pcs", "price": 400 }],
-    "image": "https://sangipizza.com/soon.png"
-  },
-  {
-    "id": 19,
-    "name": "Nuggets & Fries",
-    "category": "Starter",
-    "variants": [{ "option": "6 Pcs", "price": 450 }],
-    "image": "https://sangipizza.com/soon.png"
-  },
-  {
-    "id": 20,
-    "name": "Prima Vera Pasta",
+    "id": 42,
+    "name": "OG Flaming Pasta",
     "category": "Pasta",
-    "isPopular": true,
-    "description": "Fresh pasta with vegetables in tomato sauce",
-    "price": 750,
-    "image": "https://sangipizza.com/soon.png"
+    "price": 950,
+    "image": "https://sangipizza.com/menu-images/pasta.jpg"
   },
   {
     "id": 21,
-    "name": "Creamy White Sauce Pasta",
+    "name": "Creamy Pasta",
     "category": "Pasta",
     "description": "Pasta with creamy white sauce and herbs",
-    "price": 750,
-    "image": "https://sangipizza.com/soon.png"
+    "price": 950,
+    "image": "https://sangipizza.com/menu-images/pasta.jpg"
   },
   {
-    "id": 22,
-    "name": "Chocolate Molten Lava",
-    "category": "Dessert",
-    "description": "Warm chocolate cake with molten center",
-    "price": 490,
-    "image": "https://sangipizza.com/soon.png"
+    "id": 43,
+    "name": "Alfredo Pasta",
+    "category": "Pasta",
+    "price": 1299,
+    "image": "https://sangipizza.com/menu-images/pasta.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Italian Mac & Cheese",
+    "category": "Pasta",
+    "price": 1149,
+    "image": "https://sangipizza.com/menu-images/pasta.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Grilled Club Sandwich",
+    "category": "Sandwich",
+    "price": 850,
+    "image": "https://sangipizza.com/menu-images/sandwich.jpg"
   },
   {
     "id": 23,
     "name": "Mexican Pizza Sandwich",
     "category": "Sandwich",
     "description": "Cheesy Mexican pizza-style sandwich",
-    "price": 690,
-    "image": "https://sangipizza.com/soon.png"
+    "price": 890,
+    "image": "https://sangipizza.com/menu-images/sandwich.jpg"
   },
   {
-    "id": 24,
-    "name": "Drink 300ml",
-    "category": "Drink",
-    "price": 80,
-    "image": "https://sangipizza.com/soon.png"
+    "id": 46,
+    "name": "Black Pepper Chicken Steak",
+    "category": "Steak",
+    "isPopular": true,
+    "price": 1999,
+    "image": "https://sangipizza.com/menu-images/steak.jpg"
   },
   {
-    "id": 25,
-    "name": "Drink 500ml",
-    "category": "Drink",
-    "price": 120,
-    "image": "https://sangipizza.com/soon.png"
+    "id": 47,
+    "name": "Mushroom Steak",
+    "category": "Steak",
+    "price": 1999,
+    "image": "https://sangipizza.com/menu-images/steak.jpg"
   },
   {
-    "id": 26,
-    "name": "Drink 1 Ltr",
-    "category": "Drink",
-    "price": 150,
-    "image": "https://sangipizza.com/soon.png"
+    "id": 48,
+    "name": "American Steak",
+    "category": "Steak",
+    "price": 1999,
+    "image": "https://sangipizza.com/menu-images/steak.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Tarragon Steak",
+    "category": "Steak",
+    "price": 1999,
+    "image": "https://sangipizza.com/menu-images/steak.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Moroccan Steak",
+    "category": "Steak",
+    "price": 2199,
+    "image": "https://sangipizza.com/menu-images/steak.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Chocolate Molten Lava",
+    "category": "Dessert",
+    "description": "Warm chocolate cake with molten center",
+    "price": 580,
+    "image": "https://sangipizza.com/menu-images/lava.jpg"
   },
   {
     "id": 27,
     "name": "Drink 1.5 Ltr",
     "category": "Drink",
     "price": 200,
-    "image": "https://sangipizza.com/soon.png"
+    "image": "https://sangipizza.com/menu-images/drinks.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Drink 1 Ltr",
+    "category": "Drink",
+    "price": 150,
+    "image": "https://sangipizza.com/menu-images/drinks.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Drink 500ml",
+    "category": "Drink",
+    "price": 130,
+    "image": "https://sangipizza.com/menu-images/drinks.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Drink 300ml",
+    "category": "Drink",
+    "price": 80,
+    "image": "https://sangipizza.com/menu-images/drinks.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Water (Large)",
+    "category": "Drink",
+    "price": 120,
+    "image": "https://sangipizza.com/menu-images/drinks.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Water (Small)",
+    "category": "Drink",
+    "price": 60,
+    "image": "https://sangipizza.com/menu-images/drinks.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Extra Toppings",
+    "category": "Toppings",
+    "sizes": [
+      {
+        "label": "S",
+        "price": 180
+      },
+      {
+        "label": "M",
+        "price": 300
+      },
+      {
+        "label": "L",
+        "price": 550
+      }
+    ],
+    "image": "https://sangipizza.com/menu-images/dip.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Extra Patties",
+    "category": "Toppings",
+    "price": 250,
+    "image": "https://sangipizza.com/menu-images/dip.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Extra Special Dip",
+    "category": "Toppings",
+    "price": 70,
+    "image": "https://sangipizza.com/menu-images/dip.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Extra Cheese Slice",
+    "category": "Toppings",
+    "price": 70,
+    "image": "https://sangipizza.com/menu-images/dip.jpg"
   }
 ]
