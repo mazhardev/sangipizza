@@ -1,0 +1,4 @@
+/* Deal cards: show the whole deal picture (4:3) instead of a 200px cropped strip. */
+.item-image:has(img[src*="/menu-images/deals/"]){height:auto;background:#120c0a}
+.item-image img[src*="/menu-images/deals/"]{display:block;height:auto;aspect-ratio:4/3;object-fit:cover}
+.menu-item-card:hover .item-image img[src*="/menu-images/deals/"]{transform:none}

@@ -5,7 +5,7 @@
     "title": "Deal No.1",
     "description": "1 Mexican Fajita Pizza (S), 1 Zinger Burger, 2 Drink (300ml)",
     "price": 1199,
-    "image": "https://sangipizza.com/menu-images/deals/deal-1.jpg",
+    "image": "https://sangipizza.com/menu-images/deals/deal-1.jpg?v=2",
     "items": [
       {
         "name": "Mexican Fajita Pizza",
@@ -29,7 +29,7 @@
     "title": "Deal No.2",
     "description": "1 Extreme Supreme Pizza (M), 1 Black Pepper Chicken Steak, 1 Drink (1 Ltr)",
     "price": 2999,
-    "image": "https://sangipizza.com/menu-images/deals/deal-2.jpg",
+    "image": "https://sangipizza.com/menu-images/deals/deal-2.jpg?v=2",
     "items": [
       {
         "name": "Extreme Supreme Pizza",
@@ -53,7 +53,7 @@
     "title": "Deal No.3",
     "description": "1 Regular Flavour Pizza (M), 1 Special Flavour Pizza (M), 1 Hot Wings (6 Pcs), 1 Drink (1.5 Ltr)",
     "price": 2899,
-    "image": "https://sangipizza.com/menu-images/deals/deal-3.jpg",
+    "image": "https://sangipizza.com/menu-images/deals/deal-3.jpg?v=2",
     "items": [
       {
         "name": "Regular Flavour Pizza",
@@ -83,7 +83,7 @@
     "title": "Deal No.4",
     "description": "1 Signature Flavour Pizza (L), 1 Spin Rolls, 1 Polo Prima Vera Pasta, 1 Drink (1.5 Ltr)",
     "price": 4099,
-    "image": "https://sangipizza.com/menu-images/deals/deal-4.jpg",
+    "image": "https://sangipizza.com/menu-images/deals/deal-4.jpg?v=2",
     "items": [
       {
         "name": "Signature Flavour Pizza",
@@ -111,7 +111,7 @@
     "title": "Deal No.5",
     "description": "2 Special Flavour Pizza (L), 1 Hot Wings (6 Pcs), 1 Nuggets (6 Pcs), 1 French Fries (Regular), 1 Drink (1.5 Ltr)",
     "price": 5099,
-    "image": "https://sangipizza.com/menu-images/deals/deal-5.jpg",
+    "image": "https://sangipizza.com/menu-images/deals/deal-5.jpg?v=2",
     "items": [
       {
         "name": "Special Flavour Pizza",
